@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "placsp-scraper"
+version = "0.1.0"
+description = "Extract, filter and export Spanish public tenders from the PLACSP ATOM/CODICE feeds."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "urllib3>=2.0",
+    "lxml>=5.0",
+    "pydantic>=2.5",
+    "typer>=0.12",
+    "pypdf>=4.0",
+    "python-docx>=1.1",
+    "rich>=13.0",
+    "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+ocr = ["ocrmypdf>=16.0"]
+
+[project.scripts]
+placsp-scraper = "placsp_scraper.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/placsp_scraper"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
