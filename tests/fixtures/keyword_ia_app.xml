@@ -1,0 +1,33 @@
+<entry>
+  <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1000006</id>
+  <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=AAA6"/>
+  <title>Servicio de desarrollo de una aplicación móvil con IA</title>
+  <updated>2026-11-24T11:00:00+01:00</updated>
+  <cac-place-ext:ContractFolderStatus>
+    <cbc:ContractFolderID>IA-6</cbc:ContractFolderID>
+    <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+    <cac-place-ext:LocatedContractingParty>
+      <cac:Party><cac:PartyName><cbc:Name>Ayuntamiento de Ejemplo</cbc:Name></cac:PartyName></cac:Party>
+    </cac-place-ext:LocatedContractingParty>
+    <cac:ProcurementProject>
+      <cbc:Name>App turística</cbc:Name>
+      <cac:BudgetAmount>
+        <cbc:EstimatedOverallContractAmount currencyID="EUR">15000</cbc:EstimatedOverallContractAmount>
+        <cbc:TotalAmount currencyID="EUR">18150</cbc:TotalAmount>
+        <cbc:TaxExclusiveAmount currencyID="EUR">15000</cbc:TaxExclusiveAmount>
+      </cac:BudgetAmount>
+      <cac:RequiredCommodityClassification>
+        <cbc:ItemClassificationCode>79342000</cbc:ItemClassificationCode>
+      </cac:RequiredCommodityClassification>
+    </cac:ProcurementProject>
+    <cac-place-ext:ValidNoticeInfo>
+      <cbc-place-ext:NoticeTypeCode>DOC_CN</cbc-place-ext:NoticeTypeCode>
+      <cac-place-ext:AdditionalPublicationStatus>
+        <cbc-place-ext:PublicationMediaName>Perfil del contratante</cbc-place-ext:PublicationMediaName>
+        <cac-place-ext:AdditionalPublicationDocumentReference>
+          <cbc:IssueDate>2026-11-24</cbc:IssueDate>
+        </cac-place-ext:AdditionalPublicationDocumentReference>
+      </cac-place-ext:AdditionalPublicationStatus>
+    </cac-place-ext:ValidNoticeInfo>
+  </cac-place-ext:ContractFolderStatus>
+</entry>

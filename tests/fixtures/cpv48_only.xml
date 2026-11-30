@@ -1,0 +1,31 @@
+<entry>
+  <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1000009</id>
+  <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=AAA9"/>
+  <title>Suministro de licencias de ofimática</title>
+  <updated>2026-11-24T13:00:00+01:00</updated>
+  <cac-place-ext:ContractFolderStatus>
+    <cbc:ContractFolderID>LIC-9</cbc:ContractFolderID>
+    <cbc-place-ext:ContractFolderStatusCode>EV</cbc-place-ext:ContractFolderStatusCode>
+    <cac-place-ext:LocatedContractingParty>
+      <cac:Party><cac:PartyName><cbc:Name>Hospital de Ejemplo</cbc:Name></cac:PartyName></cac:Party>
+    </cac-place-ext:LocatedContractingParty>
+    <cac:ProcurementProject>
+      <cbc:Name>Licencias de ofimática</cbc:Name>
+      <cac:BudgetAmount>
+        <cbc:TotalAmount currencyID="EUR">30250</cbc:TotalAmount>
+        <cbc:TaxExclusiveAmount currencyID="EUR">25000</cbc:TaxExclusiveAmount>
+      </cac:BudgetAmount>
+      <cac:RequiredCommodityClassification>
+        <cbc:ItemClassificationCode>48310000</cbc:ItemClassificationCode>
+      </cac:RequiredCommodityClassification>
+    </cac:ProcurementProject>
+    <cac-place-ext:ValidNoticeInfo>
+      <cbc-place-ext:NoticeTypeCode>DOC_CN</cbc-place-ext:NoticeTypeCode>
+      <cac-place-ext:AdditionalPublicationStatus>
+        <cac-place-ext:AdditionalPublicationDocumentReference>
+          <cbc:IssueDate>2026-11-24</cbc:IssueDate>
+        </cac-place-ext:AdditionalPublicationDocumentReference>
+      </cac-place-ext:AdditionalPublicationStatus>
+    </cac-place-ext:ValidNoticeInfo>
+  </cac-place-ext:ContractFolderStatus>
+</entry>

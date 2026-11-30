@@ -1,0 +1,31 @@
+<entry>
+  <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1000010</id>
+  <title>Plataforma digital de participación ciudadana</title>
+  <updated>2026-11-24T10:00:00+01:00</updated>
+  <cac-place-ext:ContractFolderStatus>
+    <cbc:ContractFolderID>BAD-10</cbc:ContractFolderID>
+    <cac:ProcurementProject>
+      <cac:BudgetAmount>
+        <cbc:TaxExclusiveAmount currencyID="EUR">cuarenta mil</cbc:TaxExclusiveAmount>
+        <cbc:EstimatedOverallContractAmount currencyID="EUR">40000</cbc:EstimatedOverallContractAmount>
+      </cac:BudgetAmount>
+      <cac:PlannedPeriod>
+        <cbc:DurationMeasure unitCode="MON">doce</cbc:DurationMeasure>
+      </cac:PlannedPeriod>
+    </cac:ProcurementProject>
+    <cac:TenderingProcess>
+      <cac:TenderSubmissionDeadlinePeriod>
+        <cbc:EndDate>10/12/2026</cbc:EndDate>
+        <cbc:EndTime>14h</cbc:EndTime>
+      </cac:TenderSubmissionDeadlinePeriod>
+    </cac:TenderingProcess>
+    <cac-place-ext:ValidNoticeInfo>
+      <cbc-place-ext:NoticeTypeCode>DOC_CN</cbc-place-ext:NoticeTypeCode>
+      <cac-place-ext:AdditionalPublicationStatus>
+        <cac-place-ext:AdditionalPublicationDocumentReference>
+          <cbc:IssueDate>2026-11-24+01:00</cbc:IssueDate>
+        </cac-place-ext:AdditionalPublicationDocumentReference>
+      </cac-place-ext:AdditionalPublicationStatus>
+    </cac-place-ext:ValidNoticeInfo>
+  </cac-place-ext:ContractFolderStatus>
+</entry>

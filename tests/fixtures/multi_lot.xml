@@ -1,0 +1,68 @@
+<entry>
+  <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1000002</id>
+  <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=AAA2"/>
+  <summary type="text">Id licitación: LOT-7; Órgano de Contratación: Diputación de Ejemplo; Importe: 60000 EUR; Estado: PUB</summary>
+  <title>Servicios informáticos por lotes</title>
+  <updated>2026-11-24T12:00:00+01:00</updated>
+  <cac-place-ext:ContractFolderStatus>
+    <cbc:ContractFolderID>LOT-7</cbc:ContractFolderID>
+    <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+    <cac-place-ext:LocatedContractingParty>
+      <cac:Party><cac:PartyName><cbc:Name>Diputación de Ejemplo</cbc:Name></cac:PartyName></cac:Party>
+    </cac-place-ext:LocatedContractingParty>
+    <cac:ProcurementProject>
+      <cbc:Name>Servicios informáticos por lotes</cbc:Name>
+      <cbc:TypeCode>2</cbc:TypeCode>
+      <cac:BudgetAmount>
+        <cbc:EstimatedOverallContractAmount currencyID="EUR">60000</cbc:EstimatedOverallContractAmount>
+        <cbc:TotalAmount currencyID="EUR">72600</cbc:TotalAmount>
+        <cbc:TaxExclusiveAmount currencyID="EUR">60000</cbc:TaxExclusiveAmount>
+      </cac:BudgetAmount>
+      <cac:RequiredCommodityClassification>
+        <cbc:ItemClassificationCode>72000000</cbc:ItemClassificationCode>
+      </cac:RequiredCommodityClassification>
+      <cac:PlannedPeriod>
+        <cbc:StartDate>2027-01-01</cbc:StartDate>
+        <cbc:EndDate>2027-12-31</cbc:EndDate>
+      </cac:PlannedPeriod>
+    </cac:ProcurementProject>
+    <cac:ProcurementProjectLot>
+      <cbc:ID schemeName="ID_LOTE">1</cbc:ID>
+      <cac:ProcurementProject>
+        <cbc:Name>Lote 1: desarrollo de aplicaciones</cbc:Name>
+        <cac:BudgetAmount>
+          <cbc:TotalAmount currencyID="EUR">48400</cbc:TotalAmount>
+          <cbc:TaxExclusiveAmount currencyID="EUR">40000</cbc:TaxExclusiveAmount>
+        </cac:BudgetAmount>
+        <cac:RequiredCommodityClassification>
+          <cbc:ItemClassificationCode>72212000</cbc:ItemClassificationCode>
+        </cac:RequiredCommodityClassification>
+      </cac:ProcurementProject>
+    </cac:ProcurementProjectLot>
+    <cac:ProcurementProjectLot>
+      <cbc:ID schemeName="ID_LOTE">2</cbc:ID>
+      <cac:ProcurementProject>
+        <cbc:Name>Lote 2: licencias</cbc:Name>
+        <cac:BudgetAmount>
+          <cbc:TotalAmount currencyID="EUR">24200</cbc:TotalAmount>
+          <cbc:TaxExclusiveAmount currencyID="EUR">20000</cbc:TaxExclusiveAmount>
+        </cac:BudgetAmount>
+        <cac:RequiredCommodityClassification>
+          <cbc:ItemClassificationCode>48000000</cbc:ItemClassificationCode>
+        </cac:RequiredCommodityClassification>
+        <cac:RequiredCommodityClassification>
+          <cbc:ItemClassificationCode>72000000</cbc:ItemClassificationCode>
+        </cac:RequiredCommodityClassification>
+      </cac:ProcurementProject>
+    </cac:ProcurementProjectLot>
+    <cac-place-ext:ValidNoticeInfo>
+      <cbc-place-ext:NoticeTypeCode>DOC_CN</cbc-place-ext:NoticeTypeCode>
+      <cac-place-ext:AdditionalPublicationStatus>
+        <cbc-place-ext:PublicationMediaName>Perfil del contratante</cbc-place-ext:PublicationMediaName>
+        <cac-place-ext:AdditionalPublicationDocumentReference>
+          <cbc:IssueDate>2026-11-24</cbc:IssueDate>
+        </cac-place-ext:AdditionalPublicationDocumentReference>
+      </cac-place-ext:AdditionalPublicationStatus>
+    </cac-place-ext:ValidNoticeInfo>
+  </cac-place-ext:ContractFolderStatus>
+</entry>

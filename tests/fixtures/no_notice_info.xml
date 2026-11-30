@@ -1,0 +1,24 @@
+<entry>
+  <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1000005</id>
+  <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=AAA5"/>
+  <title>Servicio de soporte de aplicaciones informáticas</title>
+  <updated>2026-11-23T23:30:00Z</updated>
+  <cac-place-ext:ContractFolderStatus>
+    <cbc:ContractFolderID>APP-5</cbc:ContractFolderID>
+    <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+    <cac-place-ext:LocatedContractingParty>
+      <cac:Party><cac:PartyName><cbc:Name>Organismo Autónomo de Ejemplo</cbc:Name></cac:PartyName></cac:Party>
+    </cac-place-ext:LocatedContractingParty>
+    <cac:ProcurementProject>
+      <cbc:Name>Soporte de aplicaciones informáticas</cbc:Name>
+      <cac:BudgetAmount>
+        <cbc:EstimatedOverallContractAmount currencyID="EUR">20000</cbc:EstimatedOverallContractAmount>
+        <cbc:TotalAmount currencyID="EUR">24200</cbc:TotalAmount>
+        <cbc:TaxExclusiveAmount currencyID="EUR">20000</cbc:TaxExclusiveAmount>
+      </cac:BudgetAmount>
+      <cac:RequiredCommodityClassification>
+        <cbc:ItemClassificationCode>72250000</cbc:ItemClassificationCode>
+      </cac:RequiredCommodityClassification>
+    </cac:ProcurementProject>
+  </cac-place-ext:ContractFolderStatus>
+</entry>

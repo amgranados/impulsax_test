@@ -1,0 +1,101 @@
+<entry>
+  <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1000001</id>
+  <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=AAA1"/>
+  <summary type="text">Id licitación: EXP-2026/001; Órgano de Contratación: Ayuntamiento de Ejemplo; Importe: 45000.00 EUR; Estado: PUB</summary>
+  <title>Servicio de desarrollo web del portal municipal</title>
+  <updated>2026-11-24T10:15:00.000+01:00</updated>
+  <cac-place-ext:ContractFolderStatus>
+    <cbc:ContractFolderID>EXP-2026/001</cbc:ContractFolderID>
+    <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+    <cac-place-ext:LocatedContractingParty>
+      <cac:Party>
+        <cac:PartyName><cbc:Name>Ayuntamiento de Ejemplo</cbc:Name></cac:PartyName>
+      </cac:Party>
+    </cac-place-ext:LocatedContractingParty>
+    <cac:ProcurementProject>
+      <cbc:Name>Desarrollo y mantenimiento del portal web municipal</cbc:Name>
+      <cbc:TypeCode>2</cbc:TypeCode>
+      <cbc:SubTypeCode>7</cbc:SubTypeCode>
+      <cac:BudgetAmount>
+        <cbc:EstimatedOverallContractAmount currencyID="EUR">90000</cbc:EstimatedOverallContractAmount>
+        <cbc:TotalAmount currencyID="EUR">54450</cbc:TotalAmount>
+        <cbc:TaxExclusiveAmount currencyID="EUR">45000</cbc:TaxExclusiveAmount>
+      </cac:BudgetAmount>
+      <cac:RequiredCommodityClassification>
+        <cbc:ItemClassificationCode>72413000</cbc:ItemClassificationCode>
+      </cac:RequiredCommodityClassification>
+      <cac:RealizedLocation>
+        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
+      </cac:RealizedLocation>
+      <cac:PlannedPeriod>
+        <cbc:DurationMeasure unitCode="MON">12</cbc:DurationMeasure>
+      </cac:PlannedPeriod>
+      <cac:ContractExtension>
+        <cbc:OptionsDescription>Prórroga de 12 meses</cbc:OptionsDescription>
+        <cac:OptionValidityPeriod>
+          <cbc:Description>Máximo una prórroga anual</cbc:Description>
+        </cac:OptionValidityPeriod>
+      </cac:ContractExtension>
+    </cac:ProcurementProject>
+    <cac:LegalDocumentReference>
+      <cbc:ID>PCAP.pdf</cbc:ID>
+      <cac:Attachment><cac:ExternalReference>
+        <cbc:URI>https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=PCAP1</cbc:URI>
+      </cac:ExternalReference></cac:Attachment>
+    </cac:LegalDocumentReference>
+    <cac:TechnicalDocumentReference>
+      <cbc:ID>PPT.pdf</cbc:ID>
+      <cac:Attachment><cac:ExternalReference>
+        <cbc:URI>https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=PPT1</cbc:URI>
+      </cac:ExternalReference></cac:Attachment>
+    </cac:TechnicalDocumentReference>
+    <cac:AdditionalDocumentReference>
+      <cbc:ID>ANEXO I.docx</cbc:ID>
+      <cac:Attachment><cac:ExternalReference>
+        <cbc:URI>https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=ANX1</cbc:URI>
+      </cac:ExternalReference></cac:Attachment>
+    </cac:AdditionalDocumentReference>
+    <cac-place-ext:GeneralDocument>
+      <cac-place-ext:GeneralDocumentDocumentReference>
+        <cbc:ID>Memoria justificativa</cbc:ID>
+        <cbc:DocumentTypeCode>ZZZ</cbc:DocumentTypeCode>
+        <cac:Attachment><cac:ExternalReference>
+          <cbc:URI>https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=MEM1</cbc:URI>
+          <cbc:FileName>Memoria.pdf</cbc:FileName>
+        </cac:ExternalReference></cac:Attachment>
+      </cac-place-ext:GeneralDocumentDocumentReference>
+    </cac-place-ext:GeneralDocument>
+    <cac:TenderingTerms>
+      <cac:AwardingTerms>
+        <cac:AwardingCriteria>
+          <cbc:Description>Oferta económica</cbc:Description>
+          <cbc:AwardingCriteriaTypeCode>OBJ</cbc:AwardingCriteriaTypeCode>
+          <cbc:AwardingCriteriaSubTypeCode>1</cbc:AwardingCriteriaSubTypeCode>
+          <cbc:WeightNumeric>60</cbc:WeightNumeric>
+          <cbc:Note>Fórmula proporcional inversa, cláusula 12 del PCAP</cbc:Note>
+        </cac:AwardingCriteria>
+        <cac:AwardingCriteria>
+          <cbc:Description>Memoria técnica</cbc:Description>
+          <cbc:AwardingCriteriaTypeCode>SUBJ</cbc:AwardingCriteriaTypeCode>
+          <cbc:WeightNumeric>40</cbc:WeightNumeric>
+        </cac:AwardingCriteria>
+      </cac:AwardingTerms>
+    </cac:TenderingTerms>
+    <cac:TenderingProcess>
+      <cbc:ProcedureCode>1</cbc:ProcedureCode>
+      <cac:TenderSubmissionDeadlinePeriod>
+        <cbc:EndDate>2026-12-10</cbc:EndDate>
+        <cbc:EndTime>14:00:00</cbc:EndTime>
+      </cac:TenderSubmissionDeadlinePeriod>
+    </cac:TenderingProcess>
+    <cac-place-ext:ValidNoticeInfo>
+      <cbc-place-ext:NoticeTypeCode>DOC_CN</cbc-place-ext:NoticeTypeCode>
+      <cac-place-ext:AdditionalPublicationStatus>
+        <cbc-place-ext:PublicationMediaName>Perfil del contratante</cbc-place-ext:PublicationMediaName>
+        <cac-place-ext:AdditionalPublicationDocumentReference>
+          <cbc:IssueDate>2026-11-24</cbc:IssueDate>
+        </cac-place-ext:AdditionalPublicationDocumentReference>
+      </cac-place-ext:AdditionalPublicationStatus>
+    </cac-place-ext:ValidNoticeInfo>
+  </cac-place-ext:ContractFolderStatus>
+</entry>
