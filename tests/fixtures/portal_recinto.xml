@@ -1,0 +1,31 @@
+<entry>
+  <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1000008</id>
+  <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=AAA8"/>
+  <title>Obras de reforma del portal de acceso al recinto ferial</title>
+  <updated>2026-11-24T08:30:00+01:00</updated>
+  <cac-place-ext:ContractFolderStatus>
+    <cbc:ContractFolderID>OBRA-8</cbc:ContractFolderID>
+    <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+    <cac-place-ext:LocatedContractingParty>
+      <cac:Party><cac:PartyName><cbc:Name>Ayuntamiento de Ejemplo</cbc:Name></cac:PartyName></cac:Party>
+    </cac-place-ext:LocatedContractingParty>
+    <cac:ProcurementProject>
+      <cbc:Name>Reforma del portal de acceso al recinto</cbc:Name>
+      <cac:BudgetAmount>
+        <cbc:TotalAmount currencyID="EUR">48400</cbc:TotalAmount>
+        <cbc:TaxExclusiveAmount currencyID="EUR">40000</cbc:TaxExclusiveAmount>
+      </cac:BudgetAmount>
+      <cac:RequiredCommodityClassification>
+        <cbc:ItemClassificationCode>45000000</cbc:ItemClassificationCode>
+      </cac:RequiredCommodityClassification>
+    </cac:ProcurementProject>
+    <cac-place-ext:ValidNoticeInfo>
+      <cbc-place-ext:NoticeTypeCode>DOC_CN</cbc-place-ext:NoticeTypeCode>
+      <cac-place-ext:AdditionalPublicationStatus>
+        <cac-place-ext:AdditionalPublicationDocumentReference>
+          <cbc:IssueDate>2026-11-24</cbc:IssueDate>
+        </cac-place-ext:AdditionalPublicationDocumentReference>
+      </cac-place-ext:AdditionalPublicationStatus>
+    </cac-place-ext:ValidNoticeInfo>
+  </cac-place-ext:ContractFolderStatus>
+</entry>
