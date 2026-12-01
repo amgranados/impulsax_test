@@ -3,28 +3,28 @@
 ## Context
 The repo (`impulsax_test`) only contains an empty `README.md` and the spec [specs/procurement_scraper.md](specs/procurement_scraper.md). The goal is to build from scratch a Python CLI that reads the official PLACSP ATOM/CODICE feeds (state feed + aggregated regional feed), filters tenders whose **contract notice (DOC_CN)** was published on a target date (default use case 2026-11-24), on web/software/AI topics and under €70,000 excl. VAT, exports JSON/CSV, downloads tender documents (pliegos), extracts their text and generates a Markdown report per tender with its basic data and the structured fields already present in the XML.
 
-**After the scraper runs, Claude Code itself reads the extracted pliego texts and fills the 4 report blocks (what they ask for, payment, scoring, closing), one tender at a time, following the rules in "Phase 2". The final deliverable is `RESULTADO.md` at the repo root.**
+**After the scraper runs, Claude Code itself reads the extracted pliego texts and fills the 4 report blocks (what they ask for, payment, scoring, closing), one tender at a time, following the rules in "Phase 2". The final deliverable is `resultado_2026-11-24.md` at the repo root.**
 
 Environment: Windows 11, Python 3.12.4. Today is 2026-11-30, so the 24th is still inside the live feed (current month) and needs no monthly ZIP.
 
 User decisions:
 - **Date:** a tender matches only if `contract_notice_date` (the **earliest** DOC_CN `issue_date`) equals `target_date`. Later DOC_CN republications (e.g. DOUE) on the 24th do **not** make it match. Excluded tenders whose DOC_CN on the 24th is not the earliest are logged in `excluded_republications.json` (id, title, earliest DOC_CN date) for the "Method and limitations" section.
-- **Amount:** budget excluding VAT (`budget_excl_vat`, falling back to `estimated_value`), strictly under €70,000. This choice is stated in `RESULTADO.md`.
-- **Contratos menores:** not included by default (separate feed, usually without pliegos). Stated in `RESULTADO.md`.
-- **Commits:** commit the spec and this plan **before** writing code (`docs: spec and plan`). Then one commit per finished phase. The final commit must include `RESULTADO.md`.
+- **Amount:** budget excluding VAT (`budget_excl_vat`, falling back to `estimated_value`), strictly under €70,000. This choice is stated in `resultado_2026-11-24.md`.
+- **Contratos menores:** not included by default (separate feed, usually without pliegos). Stated in `resultado_2026-11-24.md`.
+- **Commits:** commit the spec and this plan **before** writing code (`docs: spec and plan`). Then one commit per finished phase. The final commit must include `resultado_2026-11-24.md`.
 - **Scope:** OCR and ZIP/monthly-file input are **out of scope** for this challenge. They are listed in the README as future work.
 
 ## Final structure
 ```
-pyproject.toml   .gitignore   README.md   RESULTADO.md
-specs/procurement_scraper.md   specs/plan.md
+pyproject.toml   .gitignore   README.md   resultado_2026-11-24.md
+specs/procurement_scraper.md   plans/procurement_scraper.md
 src/placsp_scraper/{__init__,__main__,cli,config,crawler,parser,filters,pliegos,report,exporter}.py
 tests/conftest.py  tests/fixtures/*.xml
 tests/{test_parser,test_filters,test_crawler}.py
 output/<safe_id>/report.md   output/report_<date>.md   results_<date>/*.json|*.csv
 ```
 - `pyproject.toml`: hatchling, src layout. Deps: `requests`, `lxml`, `pydantic>=2`, `typer`, `pypdf`, `rich`, `python-docx`, `tzdata` (on Windows `zoneinfo` has no tz database without it). Extras: `dev = [pytest]`. Script `placsp-scraper = placsp_scraper.cli:app`.
-- `.gitignore`: `cache/`, `.venv/`, `__pycache__/`, `*.egg-info`, `.env`, and the downloaded documents and extracted texts: `output/**/*.pdf`, `output/**/*.docx`, `output/**/*.zip`, `output/**/*.html`, `output/**/*.txt`. **Reports (`*.md`), `results_*` (JSON/CSV/run_summary) and `RESULTADO.md` are committed.**
+- `.gitignore`: `cache/`, `.venv/`, `__pycache__/`, `*.egg-info`, `.env`, and the downloaded documents and extracted texts: `output/**/*.pdf`, `output/**/*.docx`, `output/**/*.zip`, `output/**/*.html`, `output/**/*.txt`. **Reports (`*.md`), `results_*` (JSON/CSV/run_summary) and `resultado_2026-11-24.md` are committed.**
 - Pydantic models live in `parser.py`. The shared HTTP session lives in `crawler.py` and `pliegos.py` reuses it.
 
 ## Modules
@@ -112,7 +112,7 @@ For each tender in `output/`:
    - After each data point taken from a document, cite its source: `(PCAP, apartado X / pág. N)` or `(PPT, pág. N)`.
    - If the pliego contradicts the XML (amount, deadline, duration, weights), keep the XML value and add **"⚠ Discrepancia: el pliego indica …"**.
    - If a document has status `needs_ocr`, `not_pdf` or `download_failed`, fill what the XML provides and mark the rest as "Documento no legible automáticamente: revisar manualmente".
-4. When all tenders are done, regenerate the combined report and build **`RESULTADO.md`** at the repo root with:
+4. When all tenders are done, regenerate the combined report and build **`resultado_2026-11-24.md`** at the repo root with:
    - A summary table: expediente | órgano | título | importe sin IVA | cierre | enlace.
    - One section per tender with its 4 blocks.
    - A **"Método y limitaciones"** section: sources used (feeds 643 and 1044), date criterion (earliest DOC_CN, with the list of excluded republications), amount criterion (excl. VAT, < €70,000), topic criteria (CPV 72/48 + keywords), contratos menores excluded, tenders flagged for review and why, and documents that could not be read.
@@ -129,9 +129,9 @@ For each tender in `output/`:
 8. `pliegos.py` (with page markers in the `.txt`).
 9. `report.py` (XML-prefilled fields + `TODO (Phase 2)` placeholders). Commit.
 10. Live run with `--download-pliegos`.
-11. **Phase 2** (filling the 4 blocks + `RESULTADO.md`).
+11. **Phase 2** (filling the 4 blocks + `resultado_2026-11-24.md`).
 12. `README.md`: install, usage examples, flags, how Phase 2 works, and future work (OCR, monthly ZIP input, contratos menores feed, LLM API module for unattended daily runs, regional platforms not covered by feed 1044).
-13. Final commit including `RESULTADO.md`, reports and `results_*`.
+13. Final commit including `resultado_2026-11-24.md`, reports and `results_*`.
 
 ## Verification
 1. `pytest -q`: all green.
@@ -140,5 +140,5 @@ For each tender in `output/`:
    - Spot-check 2–3 matches against their `detail_url` (DOC_CN date, amount, CPV).
 3. `--use-cache` re-run: same results, no HTTP requests.
 4. Run with `--download-pliegos`: `output/<id>/` contains the extracted `.txt` files with page markers and a `report.md` with XML fields pre-filled.
-5. After Phase 2: no `TODO (Phase 2)` left in `RESULTADO.md`; every non-XML data point has a source citation or "No consta en el pliego"; manual check of 2–3 tenders done by the user.
-6. `git status` clean and `RESULTADO.md` visible in the public repo.
+5. After Phase 2: no `TODO (Phase 2)` left in `resultado_2026-11-24.md`; every non-XML data point has a source citation or "No consta en el pliego"; manual check of 2–3 tenders done by the user.
+6. `git status` clean and `resultado_2026-11-24.md` visible in the public repo.
