@@ -103,6 +103,23 @@ KEYWORDS: tuple[str, ...] = (
     r"saas",
     r"cloud",
     r"nube",
+    # Co-official languages (the aggregated feed publishes many entries in them).
+    # Catalan
+    r"programari",
+    r"desenvolupament (web|de programari|informatic)",
+    r"lloc web",
+    r"seu electronica",
+    r"aplicacio (mobil|web|informatica)",
+    r"aplicacions (mobils|web|informatiques)",
+    r"intel.?ligencia artificial",
+    r"xatbot",
+    r"assistent virtual",
+    # Galician
+    r"intelixencia artificial",
+    r"paxina web",
+    r"desenvolvemento (web|de software|informatico)",
+    # Basque
+    r"adimen artifiziala",
 )
 KEYWORD_PATTERN = re.compile(r"\b(" + "|".join(KEYWORDS) + r")\b", re.IGNORECASE)
 

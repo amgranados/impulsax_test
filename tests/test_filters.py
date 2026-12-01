@@ -154,6 +154,10 @@ def test_cpv_48_plus_72_no_review():
         ("Diseño de página web", ["pagina web"]),
         ("Contrato de iluminación media", []),  # 'ia' only as a whole word
         ("Migración a la nube y servicios cloud", ["nube", "cloud"]),
+        ("Desenvolupament d'una aplicació web i llicències de programari", ["aplicacio web", "programari"]),
+        ("Servei basat en intel·ligència artificial i un xatbot", ["intel·ligencia artificial", "xatbot"]),
+        ("Mantemento da páxina web con intelixencia artificial", ["paxina web", "intelixencia artificial"]),
+        ("Aplicació de productes fitosanitaris", []),
     ],
 )
 def test_keyword_matches(text, expected):
