@@ -1,0 +1,589 @@
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+PLIEGO DE CONDICIONES TÉCNICAS PARTICULARES DEL CONTRATO DE 
+SUMINISTRO DE UNA PLATAFORMA PARA LA GESTIÓN DE CLUBES DE 
+LECTURA VIRTUAL Y LAS LICENCIAS DE EBOOKS NECESARIAS PARA SU 
+DESARROLLO A ADJUDICAR POR PROCEDIMIENTO ABIERTO SIMPLIFICADO 
+SUMARIO. 
+Expediente: 300/2026/00590  
+1. OBJETO 
+Es objeto del presente contrato el arrendamiento de una plataforma para la gestión 
+de clubes de lectura virtual, que incluirá tanto las salas de lectura, las licencias de libros 
+electrónicos que sean necesarias para su desarrollo, como el mantenimiento de la 
+plataforma. 
+2. DESCRIPCIÓN TÉCNICA 
+ 
+2.1. Plataforma de gestión 
+La plataforma para la gestión de los clubes de lectura virtuales tiene que cumplir con 
+las siguientes características mínimas: 
+ 
+▪ Incluirá tanto el software, hardware y comunicaciones necesarias para gestionar 
+el alojamiento y acceso a los ebooks, como el préstamo temporal de éstos a los 
+usuarios/as del club de lectura.  
+▪ El personal bibliotecario y los usuarios/as accederán al servicio identificándose 
+mediante un usuario/contraseña a través de una dirección URL. El personal 
+bibliotecario remitirá a la empresa un código numérico por participante, lo que 
+garantizará el anonimato de los usuarios/as, y un alias para poderse dirigir a él 
+durante las sesiones. 
+▪ Será accesible a través de internet los 365 días del año, los 7 días de la semana 
+y las 24 horas del día. 
+▪ Será compatible con todos los navegadores en sus últimas versiones y diseño 
+móvil adaptado. 
+▪ Deberá cumplir con los requisitos exigidos en el RD 1112/2018, de 7 de 
+septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos 
+móviles del sector público. 
+▪ Será personalizable para adaptarla a los requisitos de imagen corporativa del 
+Ayuntamiento de Madrid. 
+▪ Dispondrá de perfiles diferenciados de lector/a y de administrador/a de la 
+plataforma. 
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+▪ Dispondrá de un sistema de autenticación para el acceso al club para 
+usuarios/as y administradores/as, independiente del sistema de gestión 
+bibliotecario. 
+▪ Ofrecerá una ayuda guiada a los administradores/as sobre las diferentes 
+acciones que se pueden llevar a cabo en la plataforma. 
+▪ Permitirá el desarrollo de al menos 3 clubes de lectura de forma simultánea para 
+500 usuarios/as concurrentes por cada uno. 
+▪ Dispondrá de buscador para poder localizar los diferentes clubs de manera 
+sencilla. 
+▪ Planificará los hitos de inicio y fin tanto de las diferentes lecturas del club, como 
+de actividades paralelas que dinamicen las lecturas. 
+▪ Ofrecerá un histórico de lecturas y actividades realizadas en el club. 
+▪ Ofrecerá una sala de chat, envío de mensajes privados y foro para favorecer la 
+comunicación y la puesta en común de opiniones de todos los seguidores/as. 
+ 
+2.2. Los contenidos (ebooks) y su acceso 
+Los contenidos y el acceso a los mismos para el desarrollo de los clubs de lectura 
+virtuales tienen que cumplir con las siguientes características: 
+▪ El adjudicatario deberá de contar con un marketplace con contenidos digitales 
+para su distribución en modelo de “préstamo simultáneo” en diversos formatos 
+(epub, PDF) e idiomas, que además puedan seleccionarse por los 
+administradores/as y se integren de forma automática con el club de lectura.  
+▪ La plataforma gestionará los derechos de los contenidos y permitirá incorporar 
+para ediciones que carezcan de ellos sistemas de protección de derechos 
+digitales a través de algún sistema del tipo DRM y/o tecnología en streaming. 
+▪ Se realizará una lectura mensual por cada sala del club de lectura de octubre a 
+junio (3 títulos al mes en total), por lo que el adjudicatario tendrá que contratar 
+las licencias necesarias para atender la demanda máxima (900 usuarios/as por 
+mes). Se cargarán licencias a demanda del personal bibliotecario según el 
+número de inscripciones. 
+▪ Se proporcionará al personal bibliotecario el acceso a los títulos mensuales 
+previo al inicio de los clubs de lectura para preparar el desarrollo de los mismos. 
+▪ Los usuarios/as autentificados de los diferentes clubs de lectura tendrán acceso 
+directo a una licencia del ebook del club al que estén apuntados, pudiendo optar 
+por participar en más de uno al mismo tiempo. 
+▪ La lectura de los ebooks se podrá hacer mediante streaming o descarga. 
+▪ La lectura permitirá añadir subrayados y notas permanentes en los textos y 
+compartir esas anotaciones y citas de los libros con el resto de los miembros del 
+club dentro de la plataforma. 
+ 
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+3. OBLIGACIONES DEL ADJUDICATARIO Y CONDICIONES DE LA 
+PRESTACIÓN DEL SERVICIO 
+El contratista será responsable del mantenimiento de la plataforma durante el tiempo 
+contratado, estando obligado a efectuar copias de seguridad diarias con períodos de 
+retención de 7 días. 
+El adjudicatario proporcionará formación al personal bibliotecario (presencial o 
+virtual) sobre la configuración y uso de la plataforma del club de lectura. Habrá una bolsa 
+de 12 horas/año (comenzando a contarse el año a partir de la fecha de inicio del 
+contrato), que podrán utilizarse a demanda del personal bibliotecario. La formación 
+virtual se impartirá a través de la herramienta de Microsoft Teams. 
+El adjudicatario deberá poner a disposición de los usuarios/as las licencias de los 
+libros electrónicos una vez que hayan sido seleccionados por el personal bibliotecario 
+en un plazo máximo de 24 horas. 
+Asimismo, habilitará un servicio de ayuda o asistencia técnica (telefónica, por correo 
+o a través de algún programa de gestión de incidencias vía web) para solucionar las 
+incidencias de los usuarios/as, que deberá dar respuesta y solución en función de la 
+gravedad de la incidencia: 
+1. Si es de gravedad alta: máximo 3 horas a contar desde la comunicación de la 
+misma. 
+2. Si es de gravedad media: máximo 24 horas a contar desde la comunicación de 
+la misma. 
+3. Si es de gravedad baja: máximo 72 horas a contar desde la comunicación de la 
+misma. 
+La gravedad de la incidencia estará en función de la inmediatez de la necesidad de 
+la solución del problema: 
+1. Gravedad alta: será aquella que suponga la paralización total del 
+funcionamiento de la plataforma. 
+2. Gravedad media: será aquella que suponga la ralentización del 
+funcionamiento o no funcionamiento de alguna de las funcionalidades. 
+3. Gravedad baja: comprende las incidencias que no supongan ninguna de las 
+anteriores consecuencias. 
+Por otro lado, deberá dejar constancia del cierre de la incidencia por correo 
+electrónico al solicitante. 
+ 
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+4. MEDIOS HUMANOS 
+El adjudicatario deberá contar durante el tiempo de vigencia del contrato con un 
+equipo de trabajo suficiente y debidamente cualificado para atender al cumplimiento de 
+las obligaciones derivadas de la ejecución del contrato, esto es para garantizar el 
+correcto funcionamiento y mantenimiento de la plataforma, la atención y resolución de 
+incidencias, la realización de copias de seguridad, el cumplimiento de las obligaciones 
+de seguridad  y demás aspectos previstos  en este pliego. 
+El personal que intervenga en estas tareas deberá contar con formación académica 
+o profesional y experiencia adecuadas a las funciones desempeñadas. Se considerará 
+adecuada, según corresponda, la formación de grado universitario, formación 
+profesional de grado superior o medio, u otras titulaciones y acreditaciones relacionadas 
+con la informática, el desarrollo y mantenimiento de aplicaciones, la administración de 
+sistemas, las bases de datos o la seguridad de la información. 
+Se entenderá que el equipo es suficiente cuando permita atender las obligaciones 
+previstas en este pliego dentro de los plazos establecidos y garantizar la continuidad del 
+servicio durante toda la vigencia contractual, incluidas las sustituciones necesarias para 
+evitar interrupciones. 
+A requerimiento del responsable del contrato, el adjudicatario facilitará información 
+justificativa de la formación y experiencia profesional del personal que intervenga en la 
+ejecución, a efectos de comprobar su adecuación a las funciones realizadas. 
+ 
+5. RESPONSABLE DEL CONTRATO 
+La empresa adjudicataria designará como interlocutor una persona como 
+coordinador técnico o responsable, así como un sustituto de este, que será el 
+interlocutor entre la empresa y la Administración que actuará como interlocutor de la 
+empresa frente al Ayuntamiento, y se responsabilizará de organizar todos los recursos 
+de la empresa para asegurar el buen funcionamiento del servicio contratado. 
+Por parte del Ayuntamiento de Madrid el Servicio de Bibliotecas Públicas dará 
+instrucciones y coordinará los servicios necesarios con las personas designadas como 
+coordinador y sustituto. 
+6. CLÁUSULAS SOCIALES 
+Se establecen las siguientes obligaciones de tipo social para la empresa 
+adjudicataria: 
+ 
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+a) Los bienes o servicios objeto del presente contrato serán producidos respetando 
+las normas socio-laborales vigentes en España y en la Unión Europea o de la 
+Organización Internacional del Trabajo (OIT). Esta cláusula deberá acreditarse 
+mediante la presentación de un documento firmado por el responsable de la 
+empresa adjudicataria en el que se comprometa a cumplir lo establecido en la 
+misma.  
+ 
+b) En la ejecución del presente contrato se tendrá en cuenta la Convención de 
+Naciones Unidad sobre los derechos de las personas con diversidad funcional, 
+así como los criterios de accesibilidad universal y de diseño universal o diseño 
+de todas las personas, tal y como son definidos estos términos en la Ley de 
+Contratos del Sector Público. Esta cláusula deberá acreditarse mediante 
+declaración firmada por el responsable de la empresa adjudicataria en el que se 
+comprometa a cumplir lo establecido en ella. 
+ 
+c) La empresa adjudicataria tiene la obligación de adoptar las medidas de 
+seguridad y salud en el trabajo que sean obligatorias para prevenir de manera 
+rigurosa los riesgos que pueden afectar a la vida, integridad y salud de las 
+personas trabajadores. La empresa adjudicataria deberá acreditar el 
+cumplimiento de estas cláusulas mediante la elaboración de un informe, firmado 
+por el responsable de la empresa, en el que se incluyan todas las medidas de 
+seguridad y salud en el trabajo que han sido adoptadas. 
+ 
+d) La empresa adjudicataria deberá acreditar mediante declaración responsable la 
+afiliación y alta en la Seguridad Social de las personas trabajadoras destinadas 
+a la ejecución del contrato. Esta obligación se extenderá a todo el personal 
+subcontratado por la empresa adjudicataria principal. La empresa acreditará esta 
+cláusula al inicio de la ejecución del contrato mediante un documento con la 
+Declaración Responsable firmada por el responsable de la empresa en la que 
+aparezca un listado de las personas destinadas a la ejecución del presente 
+contrato con su número de afiliación y alta en la Seguridad Social. Esta 
+obligación se extenderá a todo el personal subcontratado por la empresa 
+adjudicataria principal destinada a la ejecución del contrato. 
+ 
+e) En toda la documentación, publicidad, imagen o materiales que deberán aportar 
+los licitadores o que sean necesarios para la ejecución del contrato, deberá 
+hacerse un uso no sexista del lenguaje, evitar cualquier imagen discriminatoria 
+de las mujeres o estereotipos sexistas, y fomentar con valores de igualdad la 
+presencia equilibrada, la diversidad y la corresponsabilidad. Esta cláusula 
+deberá acreditarse mediante la elaboración de un documento, firmado por el 
+responsable de la empresa adjudicataria, en el que se comprometa a cumplir con 
+lo establecido en dicha cláusula. 
+ 
+f) Con carácter previo a la finalización del contrato, la empresa adjudicataria deberá 
+presentar un informe relativo al cumplimiento de las obligaciones sociales 
+exigibles legalmente de acuerdo con lo establecido en el presente pliego. 
+ 
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+g) El responsable del contrato supervisará de forma periódica el cumplimiento de 
+las obligaciones que en relación con las cláusulas sociales se hayan impuesto 
+directamente a la empresa adjudicataria en el pliego o hayan sido ofertadas por 
+éste, así como las que deriven de la legislación social y laboral vigentes. 
+  
+7. OBLIGACIONES DERIVADAS DE LA RESPONSABILIDAD PATRIMONIAL 
+ 
+En virtud de lo establecido en el Decreto del 5 de octubre de 2017 por el que se aprueba 
+la instrucción sobre responsabilidad de los contratistas en las reclamaciones de 
+responsabilidad patrimonial, la empresa adjudicataria del presente contrato de servicios 
+tendrá la obligación de indemnizar por los daños y perjuicios que ocasionaran a terceros 
+como consecuencia de la ejecución del mismo, de conformidad con lo establecido en el 
+artículo 196 de la Ley 9/2017 de Contratos del Sector Público. 
+ 
+8. OBLIGACIONES DE CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS 
+Las empresas que resulten adjudicatarias del presente contrato habrán de dar 
+cumplimiento de lo previsto en el Reglamento (UE) 2016/679 del Parlamento Europeo y 
+del Consejo, de 27 de abril de 2016, y por el que se deroga la Directiva 95/46/CE, relativo 
+a la protección de las personas físicas en lo que respecta al tratamiento de datos 
+personales y a la libre circulación de estos datos. Asimismo, deberán cumplir con lo 
+dispuesto en el Real Decreto Ley 14/2019, de 31 de octubre, por el que se adoptan 
+medidas urgentes por razones de seguridad pública en materia de administración digital, 
+contratación del sector público y telecomunicaciones.  
+9. CLÁUSULAS CONTRACTUALES DE TRANSPARENCIA 
+PRIMERA.- Todos los datos, soportes o documentos que se generen o se 
+adquieran como consecuencia del desarrollo o ejecución del contrato constituyen 
+información pública a disposición del Ayuntamiento, siendo el Ayuntamiento titular de 
+los mismos.  
+En consecuencia, el Ayuntamiento podrá requerir y disponer de los datos del 
+contrato que considere procedente, bien para su divulgación a través del Portal de 
+Transparencia y a través del Portal de Datos Abiertos, bien para atender a las solicitudes 
+de acceso a información pública o bien para cualquier otra finalidad. 
+ 
+SEGUNDA.- Quedan exceptuados de las obligaciones señaladas en la cláusula 
+anterior la información o los datos que puedan resultar afectados por la confidencialidad 
+de la oferta del contratista. A tales efectos, el contratista deberá haber indicado en su 
+oferta qué documentación o información resulta afectada por dicha confidencialidad, sin 
+que en ningún caso dicha confidencialidad pueda afectar a la totalidad de la oferta. En 
+todo caso, corresponde al órgano de contratación ponderar y determinar qué 
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+información resulta afectada por dicha confidencialidad, debiendo el contratista alegar 
+la misma cuando el Ayuntamiento le solicite la información. 
+Igualmente queda exceptuada de la obligación anterior la información o los datos 
+que resulten afectados por los secretos comerciales, licencias, patentes y derechos de 
+propiedad intelectual o industrial que correspondan al contratista o a terceros. 
+ 
+TERCERA.- Publicidad activa.-  
+De conformidad con lo dispuesto en los artículos 4 de la Ley 19/2013, de 9 de 
+diciembre de Transparencia, Acceso a la Información Pública y Buen Gobierno, 3.2, 4 y 
+disposición transitoria segunda de la Ley 10/2019, de Transparencia y de Participación 
+de la Comunidad de Madrid y 3.2 de la Ordenanza de Transparencia de la Ciudad de 
+Madrid, el contratista está obligado a suministrar al órgano de contratación, previo 
+requerimiento y en un plazo de 10 días desde el acuse de recibo de la petición, toda la 
+información que resulte necesaria para el cumplimiento de las obligaciones que en 
+materia de transparencia establece dicha normativa y la que pueda dictarse en 
+desarrollo de la misma. 
+Específicamente, deberá facilitarse toda la información que requiera el órgano 
+de contratación a fin de cumplir las obligaciones de publicidad activa que le son 
+impuestas en el artículo 22 de la ley 10/2019 de Transparencia y de Participación de la 
+Comunidad de Madrid, de 10 de abril y las que establezca la Ordenanza de 
+Transparencia de la Ciudad de Madrid de 27 de julio de 2016.  
+A los efectos de cumplimiento de las obligaciones antes señaladas, dicho 
+información será suministrada por el contratista cuando le sea requerido por el 
+responsable del contrato y, en su defecto, y en cualquier caso un mes antes de la 
+finalización del contrato. 
+ 
+CUARTA.- Acceso a Información Pública.-  
+Además de lo anteriormente señalado, con objeto de dar respuesta a las 
+solicitudes de acceso a información pública que se dirijan al Ayuntamiento, el contratista 
+estará obligado a facilitar los documentos o contenidos (y bases de datos), que hayan 
+sido elaborados, adquiridos o conservados en el ejercicio de las funciones o actividades 
+objeto del contrato, en el plazo más breve posible y en todo caso en el plazo que el 
+Ayuntamiento le señale, a fin de que el mismo pueda cumplir con los plazos máximos 
+de resolución impuestos por la ley 10/2019 de Transparencia y de Participación de la 
+Comunidad de Madrid y por la Ordenanza de Transparencia de la Ciudad de Madrid.  
+El contratista deberá alegar en un plazo de quince días desde que la información 
+le sea requerida, los derechos o intereses legítimos de los que es titular y que podrían 
+resultar afectados por la publicidad de la información solicitada. De la misma forma 
+podrá manifestar la existencia de otros posibles límites.  
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+La ponderación de los intereses y límites que puedan resultar afectados 
+corresponderá al órgano de contratación en la forma dispuesta en la cláusula siguiente. 
+  
+QUINTA.- El órgano de contratación ponderará antes de publicar o suministrar 
+la información la posible concurrencia de los límites señalados en el artículo 14 de la 
+Ley 19/2013, de 9 de diciembre de Transparencia, Acceso a la Información Pública y 
+Buen Gobierno. 
+En todo caso la información que se recabe y suministre en el desarrollo del 
+contrato deberá respetar la protección de datos de carácter personal conforme a lo 
+dispuesto en la ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos 
+Personales y garantía de los derechos digitales y al Reglamento (UE) 2016/679 del 
+Parlamento Europeo y el Consejo, de 27 de abril de 2016, relativo a la protección de las 
+personas físicas en lo que respecta al tratamiento de sus datos personales y a la libre 
+circulación de estos datos y aplicar el artículo 15 de la Ley 19/2013 de 9 de diciembre 
+de Transparencia, Acceso a Información Pública y Buen Gobierno.  
+ 
+SEXTA.- Toda la información que el contratista deba suministrar en virtud de las 
+cláusulas anteriores para su publicación en el Portal de Transparencia y en el Portal de 
+Datos Abiertos o para cualquier otra finalidad legítima, se facilitará por medios 
+electrónicos, en formas o formatos que sean abiertos, legibles por máquina, accesibles, 
+fáciles de localizar y reutilizables, conjuntamente con sus metadatos.  
+ 
+SÉPTIMA.- Toda la información, conjuntos de datos y bases de datos que se 
+generen en el desarrollo del contrato, son de titularidad del Ayuntamiento de Madrid, 
+constituyendo información del sector público municipal. En consecuencia, la propiedad 
+de dicha información corresponde exclusivamente al Ayuntamiento de Madrid tanto en 
+la ejecución o desarrollo del contrato como a su finalización.  
+Tanto el formato como los metadatos cumplirán, siempre que sea posible, 
+normas formales abiertas y deberán cumplir en todo caso la normativa municipal, 
+nacional y comunitaria que resulte de aplicación, y la guía de estándares del Organismo 
+Autónomo Informática del Ayuntamiento de Madrid.  
+A tal efecto el contratista deberá elaborar y facilitar la información con arreglo al 
+principio de “documentos abiertos desde el diseño y por defecto”.  
+ 
+OCTAVA.- El contratista deberá garantizar en todo momento a lo largo de la 
+ejecución contractual la extracción, modificación y descarga de datos derivados del 
+contrato que deberán ser puestos a disposición de la Administración cuando esta lo 
+solicite. Extracción, para obtener, desde las fuentes de datos de origen, los datasets o 
+conjuntos de datos publicables. Transformación, que puede incluir el filtrado de 
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+determinados valores, la eliminación de blancos o valores fuera de rango. Y carga o 
+traslado de la información desde la fuente original hasta el punto lógico donde hayan de 
+utilizarse. También se garantizará por parte del contratista la disponibilidad de toda la 
+información histórica de los datos.  
+ 
+NOVENA.- El contratista deberá suministrar a lo largo de toda la vigencia del 
+contrato, la información relativa al objeto del contrato, así como el contenido completo 
+de las bases de datos empleadas a efectos de facilitar su reutilización y su posible 
+incorporación y uso por parte de los sistemas de información del Ayuntamiento de 
+Madrid. Dichas bases de datos tendrán que ser suministradas con todo detalle y en 
+formato abierto y reutilizables, junto con sus metadatos. Los datos deberán reunir los 
+requisitos acordes al régimen aplicable a la información reutilizable reflejados en la 
+normativa reguladora de aplicación. 
+• Todos los datos que puedan por su naturaleza, deberán estar 
+georreferenciados, indicando la posición geográfica a la que esté asociado el dato o 
+documento, de forma que sea posible su localización sobre una representación 
+cartográfica y la explotación de su carácter espacial.  
+• Siempre que sea posible, el dato estará descrito semánticamente, y esta 
+información se guardará junto al dato en la base de datos. Los datos y documentos 
+deberán estar asociados a descriptores semánticos, los cuales aportarán conocimiento 
+sobre el significado de aquéllos y su contexto. Los esquemas de representación de la 
+información y los vocabularios de los que se tomen los descriptores, deberán estar 
+estandarizados y ser abiertos.  
+• La extracción de datos que se solicite podrá ser total, incremental o por 
+rango de fechas. Siempre que sea posible, estos procesos deberán poder programarse 
+y ejecutarse de forma desatendida, con la periodicidad que se desee, dejando los 
+conjuntos de datos, en unos recursos de red o similar especificados por los servicios 
+centrales informáticos del Ayuntamiento.  
+• Si los anteriores conjuntos de datos contienen información afectada por 
+alguno de los límites de publicidad activa y acceso a la información pública establecidos 
+en la regulación de transparencia y aquellos otros recogidos en la legislación sectorial 
+que resulte de aplicación, se tendrán que realizar dos tipos de explotaciones, una con 
+todos los datos, y otra con los datos que se puedan publicar.  
+• Además de la descarga masiva, siempre que sea posible, se facilitará la 
+puesta a disposición de los datos para su reutilización en un formato legible por máquina 
+a través de las API adecuadas, basado en estándares abiertos, y bajo las 
+recomendaciones del departamento de informática correspondiente. En cualquier caso, 
+además de los conjuntos de datos de alto valor de acuerdo con la Directiva 2019/1024 
+(UE) de 20 de junio de 2019, la disponibilidad de API será prioritaria en datos de gran 
+volumen de información o de alta importancia en tiempo real.  
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+• Cuando la puesta a disposición de datos dinámicos para su reutilización 
+inmediatamente después de su recopilación, pudiera ser inviable técnica o 
+económicamente, suponiendo así un esfuerzo desproporcionado, esos datos dinámicos 
+se pondrán a disposición para su reutilización en un plazo o con restricciones técnicas 
+temporales que no perjudiquen indebidamente la explotación de su potencial económico 
+y social.  
+ 
+DÉCIMA.- La responsabilidad por el suministro de datos erróneos, las 
+interrupciones en la transmisión de los datos y el trabajo interpretativo de baja calidad 
+(en caso de que este se comparta con conjuntos de datos), así como por la destrucción, 
+pérdida o alteración de datos (ilícita o accidental) que pueda causar daños corresponde 
+al contratista. 
+ 
+UNDÉCIMA.- A la finalización del contrato, el contratista proporcionará al 
+Ayuntamiento de Madrid la información completa de las bases de datos, en formato 
+abierto y reutilizable, junto con sus metadatos, incluyendo la serie histórica de la 
+información, el modelo de datos y toda la documentación necesaria para su 
+interpretación, siguiendo las directrices de los responsables informáticos.  
+Corresponderá al Ayuntamiento exclusivamente la disposición de la información 
+generada por el contrato sin que el contratista pueda realizar ningún uso o disposición 
+de la misma sin autorización expresa del Ayuntamiento. 
+10. CLÁUSULAS SOBRE EL ACCESO A LA RED CORPORATIVA Y LA 
+SEGURIDAD DE LA INFORMACIÓN 
+Acceso a la red corporativa 
+Si para las tareas de gestión, administración o mantenimiento de los sistemas objeto del 
+contrato se necesitara acceso a la red corporativa del Ayuntamiento de Madrid, 
+Informática del Ayuntamiento de Madrid (en adelante IAM) no facilitará ninguna línea de 
+conexión requerida para ese fin; el acceso deberá realizarse utilizando el servicio de 
+acceso remoto para empresas ofrecido por IAM y cumpliendo las condiciones de uso 
+exigidas por IAM para su uso. 
+ 
+Identificación y Autenticación 
+Cuando el servicio prestado o el sistema a desarrollar/desplegar/mantener custodie 
+información propiedad del Ayuntamiento que NO es pública y deba ser accedido por 
+personal municipal, se delegará la autenticación de los usuarios en la plataforma de 
+identidad corporativa del Ayuntamiento de Madrid. 
+En todo caso, todos los sistemas que manejen información propiedad del Ayuntamiento 
+deben ser configurados con una política de identificación y autenticación que cumpla, al 
+menos, lo descrito en la normativa de autenticación aprobada por el Ayuntamiento 
+(basada en el ENS). 
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+ 
+Control de acceso 
+El acceso al servicio del adjudicatario o el sistema a desarrollar/desplegar/mantener 
+objeto del contrato deberá seguir los siguientes principios: 
+ 
+a) Mínimo privilegio. Los privilegios de cada usuario se reducirán al mínimo 
+estrictamente necesario para cumplir sus obligaciones. De esta forma se acotan los 
+daños que pudiera causar una entidad, de forma accidental o intencionada. 
+b) Necesidad de conocer. Los privilegios se limitarán de forma que los usuarios sólo 
+accederán al conocimiento de aquella información requerida para cumplir sus 
+obligaciones. 
+c) Capacidad de autorizar. Sólo y exclusivamente el personal con competencia para ello, 
+podrá conceder, alterar o anular la autorización de acceso a los recursos, conforme a 
+los criterios establecidos por su responsable. 
+Debe restringirse al mínimo imprescindible el acceso mediante roles con privilegios 
+especiales de administración. 
+ 
+ 
+ 
+ 
+Seguridad de la Información 
+El adjudicatario deberá garantizar que todas las actividades realizadas en el 
+marco del contrato cumplen la normativa vigente en materia de seguridad de la 
+información, incluyendo, pero no limitándose a: 
+• El Esquema Nacional de Seguridad (ENS), aprobado por el Real Decreto 
+311/2022, de 3 de mayo. 
+• El Real Decreto-ley 12/2018, de seguridad de las redes y sistemas de 
+información. 
+• El Real Decreto-ley 14/2019, de seguridad pública en administración digital y 
+contratación. 
+• La Política de Seguridad de la Información del Ayuntamiento de Madrid, 
+publicada en el BOAM núm. 9177 (11/07/2022), así como sus instrucciones 
+de desarrollo. 
+El adjudicatario deberá informar al responsable del contrato de cualquier 
+incidencia relevante o limitación en el cumplimiento de dichas obligaciones. 
+Asimismo, se designará un Punto de Contacto (PoC) específico para la gestión 
+de la seguridad, conforme al artículo 13 del ENS. 
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+Medidas y configuración de seguridad 
+Las medidas de seguridad aplicables serán las correspondientes del Anexo II del 
+ENS, según la categoría MEDIA. 
+El adjudicatario deberá realizar un análisis de riesgos conforme a la guía CCN-
+STIC 803, y aplicar las medidas técnicas y organizativas necesarias para su mitigación. 
+Todos los componentes tecnológicos deberán configurarse conforme a las guías 
+CCN-STIC del CCN-CERT, eliminando contraseñas o configuraciones por defecto, y 
+aplicando las buenas prácticas. 
+Cuando el contrato incluya desarrollo de software, se aplicarán metodologías 
+verificables de desarrollo seguro y orientado a la privacidad. 
+La información no pública deberá cifrarse en tránsito fuera del Ayuntamiento. 
+Identificación y autenticación 
+Cuando el servicio acceda a información no pública, se deberá utilizar la 
+Plataforma de Identidad Corporativa del Ayuntamiento de Madrid o el sistema estatal 
+Cl@ve según el tipo de acceso. 
+Cualquier otro método de autenticación requerirá autorización previa por parte 
+de IAM. 
+Se deberá cumplir la normativa de autenticación del Ayuntamiento, incluyendo 
+compatibilidad con el doble factor municipal.  
+Cuando el contrato incluya la creación o modificación de un sitio, portal o 
+aplicación web accesible en Internet y no exista acuerdo previo con IAM para su 
+alojamiento, el adjudicatario deberá instalar un certificado de autenticación válido para 
+el dominio (TLS 1.2 o superior), y configurar el sitio para que la ruta /.well-
+known/security.txt redirija siempre a https://www.madrid.es/.well-known/security.txt, 
+cumpliendo el estándar RFC 9116. 
+El control de acceso deberá seguir los principios de mínimo privilegio, necesidad 
+de conocer y capacidad de autorizar. 
+Las claves criptográficas deberán protegerse conforme a las guías CCN-STIC, y 
+ningún programa instalado en puestos corporativos deberá requerir permisos de 
+administración para su ejecución por usuarios no privilegiados. 
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+Registros, actualizaciones y vulnerabilidades 
+Los sistemas deberán mantener registros de actividad de quienes los usen, 
+durante al menos dos años permitiendo la trazabilidad de las acciones. 
+El adjudicatario aplicará de forma diligente las actualizaciones de seguridad y 
+corregirá las vulnerabilidades comunicadas por el Ayuntamiento o detectadas durante 
+la ejecución del contrato. 
+Cada recurso de computación deberá contar con un sistema EDR activo y 
+actualizado. 
+Incidentes de seguridad 
+El adjudicatario será responsable de la gestión de ciberincidentes en todo su 
+ciclo de vida (detección, contención, mitigación y recuperación), conforme a la guía 
+CCN-STIC-817. 
+Deberá notificar de inmediato al responsable del contrato sobre cualquier 
+incidente que afecte o pueda afectar a la información o servicios municipales, 
+colaborando hasta su resolución completa. 
+Confidencialidad y auditoría 
+El adjudicatario y su personal estarán obligados a guardar confidencialidad sobre 
+toda la información y documentación a la que accedan con motivo del contrato, incluso 
+después de su finalización. 
+El Ayuntamiento podrá realizar auditorías de seguridad para verificar el 
+cumplimiento de las obligaciones establecidas en la presente cláusula, incluyendo 
+revisiones técnicas, documentales y operativas. 
+Cláusula para productos software y licencias  
+Durante toda la vigencia del contrato, incluyendo sus prórrogas, todo el software 
+necesario para el desarrollo del objeto del contrato debe ser proporcionado por el 
+adjudicatario, que también proporcionará, con independencia de su modelo de 
+licenciamiento, las licencias necesarias para sus trabajadores.  
+Si fuera necesario licenciamiento específico para la ejecución del contrato, en 
+los puestos de trabajo municipales, las licencias deberán se proporcionadas por el 
+adjudicatario previa solicitud de autorización a IAM.  
+
+ 
+ 
+DIRECCIÓN GENERAL DE BIBLIOTECAS, ARCHIVOS Y MUSEOS 
+SUBDIRECCIÓN GENERAL DE BIBLIOTECAS Y ARCHIVOS 
+SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+Si fuera necesario que las licencias suministradas pertenezcan al “tenant” 
+Microsoft del Ayuntamiento de Madrid (@madrid.es) será el adjudicatario el encargado 
+de gestionar su inclusión en él, y cuando estén disponibles en el “tenant”, IAM será el 
+encargado de asignarlas. 
+ 
+Firmado electrónicamente 
+LA JEFA DE SERVICIO DE TECNOLOGÍA, INNOVACIÓN Y ACCESIBILIDAD 
+ 
+Lidia Teira Serrano

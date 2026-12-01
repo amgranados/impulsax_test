@@ -1,0 +1,64 @@
+{
+  "target_date": "2026-11-24",
+  "started_at": "2026-11-30T21:19:16.358559+01:00",
+  "finished_at": "2026-11-30T21:23:56.399561+01:00",
+  "criteria": {
+    "max_amount": 70000.0,
+    "amount_field": "budget",
+    "statuses": []
+  },
+  "feeds": {
+    "placsp": {
+      "source": "cache",
+      "pages_read": 24,
+      "oldest_updated": "2026-11-23T14:06:23.979000+01:00",
+      "entries_seen": 11790,
+      "deleted_entries_seen": 25,
+      "unique_ids": 11042,
+      "deleted_ids": 14,
+      "max_pages_hit": false,
+      "stopped_reason": "reached_target_date",
+      "errors": []
+    },
+    "aggregated": {
+      "source": "cache",
+      "pages_read": 12,
+      "oldest_updated": "2026-11-23T12:07:05.014000+01:00",
+      "entries_seen": 5379,
+      "deleted_entries_seen": 399,
+      "unique_ids": 4773,
+      "deleted_ids": 399,
+      "max_pages_hit": false,
+      "stopped_reason": "reached_target_date",
+      "errors": []
+    }
+  },
+  "unique_tenders_after_dedup": 15814,
+  "cross_feed_duplicates": 1,
+  "deleted_entries": 413,
+  "filter": {
+    "evaluated": 15814,
+    "failed_date": 15236,
+    "excluded_no_amount": 0,
+    "failed_amount": 303,
+    "failed_status": 0,
+    "failed_topic": 258,
+    "matched": 17
+  },
+  "matches": 17,
+  "matches_needing_review": 7,
+  "max_pages_hit": false,
+  "documents": {
+    "ok": 37,
+    "not_pdf": 26,
+    "needs_ocr": 0,
+    "download_failed": 0,
+    "pending": 0
+  },
+  "outputs": {
+    "json": "results_2026_11_24.json",
+    "csv": "results_2026_11_24.csv",
+    "summary": "run_summary.json",
+    "report": "output\\report_2026-11-24.md"
+  }
+}
