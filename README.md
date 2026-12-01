@@ -2,7 +2,16 @@
 
 A CLI that pulls Spanish public tenders from the official **PLACSP Open Data ATOM feeds (CODICE)**, filters them by contract-notice date, amount and topic (web / software / AI), exports JSON and CSV, downloads the tender documents and writes a per-tender report in four blocks.
 
-The spec it implements is in [specs/procurement_scraper.md](specs/procurement_scraper.md).
+The spec it implements is in [specs/procurement_scraper.md](specs/procurement_scraper.md) and the implementation plan in [plans/procurement_scraper.md](plans/procurement_scraper.md).
+
+## Result for 24 November 2026
+
+**The deliverable is [resultado_2026-11-24.md](resultado_2026-11-24.md)** (in Spanish): 13 tenders published on 24/11/2026 about web development, software and AI, under €70,000 excl. VAT. Each one has its basic data and the 4 blocks taken from the PCAP/PPT. It also lists the candidates that were discarded and why.
+
+It was produced in two phases:
+
+1. **Scraper (this repo):** crawl both feeds, filter, download the documents and extract their text. This gave 17 candidates (`results_2026_11_24.json` / `.csv`, `run_summary.json`).
+2. **Reading the documents (Claude Code):** for each candidate, the extracted text of the PCAP/PPT was read to fill the 4 blocks and discard the false positives. One tender that the filters missed (Ayuntamiento de Madrid, CPV 30211300) was added after a manual review of the borderline cases.
 
 ## Installation
 
@@ -68,6 +77,8 @@ output/<folder_id>/report.md   # per-tender report (4 blocks)
 output/<folder_id>/*.pdf|.txt  # documents and extracted text (with --download-pliegos)
 cache/<feed>/page_NNNN.atom    # raw pages (for --use-cache and debugging)
 ```
+
+Only the `.md` reports and the extracted `.txt` files under `output/` are committed. The original documents are not, and `--download-pliegos` downloads them again.
 
 Each report fills in what the XML provides (amounts, duration, extensions, award criteria with their weights and notes, deadline). It leaves `TODO (from PPT/PCAP)` markers for the scope, payment terms, price formula, abnormally-low tender rule (baja temeraria) and submission method, with paths to the extracted `.txt` files so a person or an LLM can complete them.
 
